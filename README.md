@@ -131,11 +131,11 @@ make clean
 
 - [ ] NTFS support
 - [ ] basic application for the OS
+- [ ] ELF binary loader
 
 ### Planned
 
 - [ ] Process scheduler (round-robin)
-- [ ] ELF binary loader
 - [ ] Networking stack (TCP/IP)
 - [ ] Package manager
 - [ ] Multi-core support (SMP)
